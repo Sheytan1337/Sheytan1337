@@ -9,7 +9,7 @@
 
 [![Discord](https://img.shields.io/discord/1368874152550731797?style=flat-square&logo=discord&label=Discord)](https://discord.gg/Pu6DaADneY)
 [![YouTube](https://img.shields.io/badge/YouTube-Sheytan1337-red?style=flat-square&logo=youtube)](https://www.youtube.com/channel/UCt00SFqoLi7BjmejezmCZ6g)
-[![Website](https://img.shields.io/website?down_color=red&down_message=Offline&label=Website&style=flat-square&up_color=darkgreen&up_message=Online&url=https%3A%2F%2Finfinity-solutions.es)](https://infinity-solutions.es)
+[![Website](https://img.shields.io/website?down_color=red&down_message=Offline&label=Website&style=flat-square&up_color=darkgreen&up_message=Online&url=https%3A%2F%2Finfinity-solutions.es)](https://rising-v.de)
 [![GitHub Followers](https://img.shields.io/github/followers/Sheytan1337?style=flat-square&logo=github)](https://github.com/Sheytan1337)
 
 ---
