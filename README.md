@@ -25,6 +25,7 @@ I enjoy turning ideas into functional projects, building useful tools and explor
 
 [![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org/)
 
 ### Web Development
@@ -87,8 +88,5 @@ I develop custom scripts, resources and individual server systems.
 
 ---
 
-<p align="center">
-  <i>"Turning ideas into code, and code into reality."</i>
-  <br />
-  <b> Sheytan1337</b>
-</p>
+> *"Turning ideas into code, and code into reality."*  
+>  **Sheytan1337**
