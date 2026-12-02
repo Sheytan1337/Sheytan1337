@@ -90,5 +90,5 @@ I develop custom scripts, resources and individual server systems.
 <p align="center">
   <i>"Turning ideas into code, and code into reality."</i>
   <br />
-  <b>— Sheytan1337</b>
+  <b> Sheytan1337</b>
 </p>
