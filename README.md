@@ -1,53 +1,97 @@
-# 👋 Hey, ich bin Sheytan1337
+# 👋 Hey, ich bin Sheytan1337!
 
-👾 Entwickler | 🌐 Web Security Enthusiast | 🎮 Community Builder  
-🎯 Ziel: Tools & Plattformen erschaffen, die anderen wirklich weiterhelfen.
+**FiveM Developer · Software Developer · Web Developer**
 
----
+🎮 Ich entwickle FiveM-Ressourcen, programmiere eigene Systeme und setze kreative Ideen in funktionierende Projekte um.
 
-## 🌐 Online & Vernetzt
+Mein Fokus liegt auf FiveM Development, Backend- und Frontend-Entwicklung sowie modernen und performanten Lösungen.
 
-[![Discord](https://img.shields.io/discord/1368874152550731797?style=flat-square&logo=discord&label=Discord)](https://discord.gg/Pu6DaADneY)
-[![YouTube](https://img.shields.io/badge/YouTube-Sheytan1337-red?style=flat-square&logo=youtube)](https://www.youtube.com/channel/UCt00SFqoLi7BjmejezmCZ6g)
-[![Website](https://img.shields.io/website?down_color=red&down_message=Offline&label=Website&style=flat-square&up_color=darkgreen&up_message=Online&url=https%3A%2F%2Finfinity-solutions.es)](https://rising-v.de)
-[![GitHub Followers](https://img.shields.io/github/followers/Sheytan1337?style=flat-square&logo=github)](https://github.com/Sheytan1337)
+**🎯 Mein Ziel:** Hochwertige Scripts, innovative Systeme und digitale Plattformen entwickeln, die einen echten Mehrwert bieten.
 
 ---
 
-## ⚙️ Tools & Sprachen
+## 🌐 Connect with me
 
-<p align="left">
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" alt="JavaScript (.js / .mjs)"/>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" alt="CSS"/>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML"/>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/yarn/yarn-original.svg" alt="YAML (via CI/CD)"/>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"/>
-  <img height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL / MySQL"/>
-</p>
-
+\<p align="left">   \<a href="[https://discord.gg/Pu6DaADneY](https://discord.gg/Pu6DaADneY)">     \<img src="[https://img.shields.io/discord/1368874152550731797?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2](https://img.shields.io/discord/1368874152550731797?style=for-the-badge\&logo=discord\&logoColor=white\&label=Discord\&color=5865F2)" />   \</a>   \<a href="[https://www.youtube.com/channel/UCt00SFqoLi7BjmejezmCZ6g](https://www.youtube.com/channel/UCt00SFqoLi7BjmejezmCZ6g)">     \<img src="[https://img.shields.io/badge/YouTube-Sheytan1337-red?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Sheytan1337-red?style=for-the-badge\&logo=youtube\&logoColor=white)" />   \</a>   \<a href="[https://rising-v.de](https://rising-v.de)">     \<img src="[https://img.shields.io/badge/Website-rising--v.de-00C853?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-rising--v.de-00C853?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Sheytan1337](https://github.com/Sheytan1337)">     \<img src="[https://img.shields.io/github/followers/Sheytan1337?style=for-the-badge&logo=github&label=Followers](https://img.shields.io/github/followers/Sheytan1337?style=for-the-badge\&logo=github\&label=Followers)" />   \</a> \</p>
 
 ---
 
-## 🚀 Aktuell in Entwicklung
+## 💻 Tech Stack & Skills
 
-### 🎮 **Sentinel Studios** – Kreativplattform mit Discord-Login *(in Planung)*
+**Programming Languages**
 
-Ich arbeite aktuell an einem Webprojekt mit dem Ziel, eine **Community-Plattform** zu schaffen, auf der Nutzer:
+\<p align="left">   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg)" alt="C#" />   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" alt="JavaScript" />   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg)" alt="Lua" /> \</p>
 
-- 🔐 sich per **Discord Login** authentifizieren können  
-- 🧾 ein **eigenes Dashboard** erhalten  
-- 📤 **eigene Arbeiten hochladen** und der Community bereitstellen können  
-- ♻️ Inhalte anderer Nutzer entdecken und wiederverwenden können  
+**Web Development**
 
-📌 **Aktueller Stand:** Konzeptphase und erste technische Umsetzung
+\<p align="left">
+&#x20; \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" alt="HTML5" />
+&#x20; \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" alt="CSS3" />
+\</p>
 
----
+**Databases & Tools**
 
-## 📫 Kontaktieren
-
-- 📧 E-Mail: `Wird bald veröffentlicht 🚧`  
-- 🗨️ Discord: `sheytan187` *(oder direkt im Server oben)*
+\<p align="left">   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)" alt="MySQL" />   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" alt="MongoDB" />   \<img height="42" src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" alt="Git" /> \</p>
 
 ---
 
-> "Code ist Magie, wenn man weiß, wie man ihn spricht." – *Sheytan1337* 
+## 🎮 FiveM Development
+
+FiveM ist einer meiner zentralen Entwicklungsbereiche.
+
+Ich beschäftige mich unter anderem mit:
+
+- ⚙️ Entwicklung eigener FiveM Scripts und Resources
+- 🌐 NUI Development mit HTML, CSS und JavaScript
+- 🔧 Client- und Server-Side Development
+- 🧩 Entwicklung individueller Gameplay-Systeme
+- 🗄️ Datenbankintegration und Backend-Logik
+- 🚀 Performance und Optimierung von Resources
+
+---
+
+## 🚀 Current Projects
+
+### 🎮 Sentinel Studios
+
+\<sub>COMMUNITY PLATFORM · IN DEVELOPMENT\</sub>
+
+Eine Plattform, die Kreativität, Community und digitale Zusammenarbeit miteinander verbindet.
+
+**Planned Features:**
+
+- 🔐 Discord OAuth2 Authentication
+- 📊 Personal User Dashboard
+- 📤 Upload und Veröffentlichung eigener Projekte
+- ♻️ Community Content Sharing
+- 🌍 Eine zentrale Plattform für kreative Entwickler
+
+\<badge>In Planning\</badge> \<badge>Early Development\</badge>
+
+---
+
+## 📌 Interests
+
+- 🎮 FiveM Development
+- 💻 Software & Application Development
+- 🌐 Web Development
+- 🔐 Web Security & Cybersecurity
+- ⚙️ Automation & Custom Tools
+- 🚀 Neue Technologien und innovative Projekte
+
+---
+
+## 📫 Contact
+
+- 💬 **Discord:** `sheytan187`
+- 🌐 **Website:** [rising-v.de](https://rising-v.de)
+- 🎥 **YouTube:** [Sheytan1337](https://www.youtube.com/channel/UCt00SFqoLi7BjmejezmCZ6g)
+- 📧 **E-Mail:** Coming soon...
+
+---
+
+\<p align="center">
+&#x20; \<i>"Turning ideas into code, and code into reality."\</i>
+&#x20; \<br/>
+&#x20; \<b>— Sheytan1337\</b>
+\</p>
